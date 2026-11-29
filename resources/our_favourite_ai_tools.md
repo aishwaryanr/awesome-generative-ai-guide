@@ -163,3 +163,7 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 **Getting Started with NotebookLM:**  
 - [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+
+## Whiteboard AI Tutor
+
+[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) is an MIT-licensed lesson player and structured drawing reference implementation. Replay recorded AI explanations and inspect a maintainer-published model benchmark. New lessons require user-provided model API keys; this is not a hosted tutoring service.
