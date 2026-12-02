@@ -163,3 +163,5 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 **Getting Started with NotebookLM:**  
 - [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects via CLI/MCP for coding-agent workflows.
