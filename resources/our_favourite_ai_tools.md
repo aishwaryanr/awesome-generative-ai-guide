@@ -117,6 +117,14 @@ With Opik, you can log, view, and evaluate your LLM (Large Language Model) trace
 - [Opik Documentation](https://www.comet.ml/docs/opik/quickstart)
 - [YouTube: Introducing Opik: Open-Source LLM Evaluation from Comet](https://www.youtube.com/watch?v=B4oboG62lyA)
 
+## AI Cloud Status Monitor MCP
+
+AI Cloud Status Monitor MCP is an open-source Model Context Protocol server that aggregates live operational status, component health, and incident feeds across OpenAI, Anthropic, Google, Cloudflare, and major AI cloud providers. It requires no API keys and exposes structured Streamable HTTP tools so engineering teams and coding agents can check upstream outages directly during incident triage.
+[Visit AI Cloud Status Monitor MCP on GitHub](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp)
+
+Getting Started with AI Cloud Status Monitor MCP
+- [GitHub Repository and Setup Guide](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp)
+
 
 
 ---
