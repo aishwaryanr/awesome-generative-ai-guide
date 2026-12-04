@@ -162,4 +162,15 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 
 **Getting Started with NotebookLM:**  
-- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)
+
+---
+
+## Present of AI
+
+**Present of AI** is an open-access AI industry intelligence hub combining a CC BY 4.0 timeline dataset of 5,200+ dated, source-linked events across 1,360+ publishers, a daily tracker of 16,700+ open AI roles across 1,500+ companies, and a read-only remote MCP endpoint listed in the official MCP Registry, Claude Directory, and ChatGPT Plugin Directory.  
+[Visit Present of AI](https://presentofai.com/)
+
+**Getting Started with Present of AI:**  
+- [Connect via Remote MCP](https://presentofai.com/mcp)  
+- [Explore Open CC BY 4.0 AI Timeline Dataset](https://github.com/techa-ai/ai-timeline-dataset)  
