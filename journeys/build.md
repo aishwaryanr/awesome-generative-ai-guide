@@ -178,6 +178,7 @@ Fine-tuning tutorials (Topic: [Fine-tuning](../topics/fine-tuning.md)):
 Comprehensive code repositories:
 
 - **[LLM-PlayLab](https://github.com/Sakil786/LLM-PlayLab)** 🌐 🛠️: a collection of projects built with transformer models.
+- **[LLM Coding Sheet](https://build-ai-from-scratch.vercel.app/problems/)** 🌐 📝 (2026): 30 from-scratch Python problems (BPE, attention, sampling, a KV cache, LoRA) with tests that run in the browser.
 
 Next: [Build 301](#build-301-production-and-frontier).
 
