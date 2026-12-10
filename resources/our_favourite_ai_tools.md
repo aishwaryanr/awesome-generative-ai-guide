@@ -162,4 +162,14 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 
 **Getting Started with NotebookLM:**  
-- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)
+
+## oleg-x402-tools
+
+**oleg-x402-tools** is a live AI agent verification and developer utilities platform exposing 346 HTTP endpoints and 687 remote MCP tools over Streamable HTTP (`https://x402.fored.id/mcp`). It provides single-call DNS/TLS/security audits, GitHub supply-chain trust scoring, and agent-ready developer utilities with pay-per-call x402 (Base USDC) and Tempo MPP support.
+
+[Visit oleg-x402-tools](https://x402.fored.id)
+
+**Getting Started with oleg-x402-tools:**  
+- [Live Discovery Catalog (x402.json)](https://x402.fored.id/.well-known/x402.json)  
+- [Remote MCP Endpoint](https://x402.fored.id/mcp)  
