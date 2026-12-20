@@ -14,6 +14,8 @@ Models that work across text, images, audio, and video: diffusion models, vision
 - **[How Diffusion Models Work](https://www.deeplearning.ai/short-courses/how-diffusion-models-work/)** 🌐 🎥 by DeepLearning.AI
 - **[How to Use Midjourney, AI Art and ChatGPT to Create an Amazing Website](https://www.youtube.com/watch?v=5wdCev86RYE)** 🌐 🎥 by Brad Hussey
 
+- **[Build a branded AI image workflow (Chinese)](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx)** 🌐 📝 (2026) by Ace Data Cloud. A hands-on company-authored example using a reference product photo, a small user trial, and a print-ready acceptance checklist.
+
 ## 🏗️ Build 201
 
 - **[11-777: Multimodal Machine Learning](https://www.youtube.com/playlist?list=PL-Fhd_vrvisNM7pbbevXKAbT_Xmub37fA)** 🌐 🎥 by Carnegie Mellon University
