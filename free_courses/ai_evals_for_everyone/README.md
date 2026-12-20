@@ -4,15 +4,15 @@
 
 Welcome to **AI Evals for Everyone**, a beginner-friendly 101 course that clears up all the confusion around AI evaluation. No matter your background, this course will equip you with practical knowledge to build evaluations that actually work.
 
-## 🎬 NEW: Watch on YouTube!
+## 🎬 Updated December 21, 2026: Full Course on YouTube
 
-**The complete course is now available as a video series!**
+**Watch the updated course, with content refreshed for 2027.**
 
-[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch%20Now-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/playlist?list=PLZoalK-hTD4VPIkRXNdSEwcTCt2QUgEPR)
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch%20Now-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=_4QZbz_W0_g)
 
-**Bonus Content**: The YouTube series includes **3 additional hands-on chapters** on **Building Evals with [Arize AI](https://app.arize.com/auth/join?utm_source=aish&utm_medium=partner&utm_campaign=learnarize2026&utm_content=free-signup)** - practical tutorials to implement everything you've learned!
+**Bonus Content**: The full course includes **3 hands-on chapters** on **Building Evals with [Arize AI](https://app.arize.com/auth/join?utm_source=aish&utm_medium=partner&utm_campaign=learnarize2026&utm_content=free-signup)** - practical tutorials to implement everything you've learned!
 
-[**Watch the Full Playlist →**](https://www.youtube.com/playlist?list=PLZoalK-hTD4VPIkRXNdSEwcTCt2QUgEPR)
+[**Watch the Full Course →**](https://www.youtube.com/watch?v=_4QZbz_W0_g)
 
 ## 🎓 Get Certified!
 
@@ -78,8 +78,8 @@ Start from zero and learn step-by-step how to build AI evaluation systems. This 
 
 ## 🔗 Additional Resources
 
-### 🎬 YouTube Video Series
-**[Watch the Complete Video Course](https://www.youtube.com/playlist?list=PLZoalK-hTD4VPIkRXNdSEwcTCt2QUgEPR)** - All chapters available as videos, plus 3 bonus hands-on chapters on building evals with [Arize AI](https://app.arize.com/auth/join?utm_source=aish&utm_medium=partner&utm_campaign=learnarize2026&utm_content=free-signup)!
+### 🎬 Full YouTube Course
+**[Watch the Complete Video Course](https://www.youtube.com/watch?v=_4QZbz_W0_g)** - All chapters in one video, including 3 hands-on chapters on building evals with [Arize AI](https://app.arize.com/auth/join?utm_source=aish&utm_medium=partner&utm_campaign=learnarize2026&utm_content=free-signup)!
 
 ### 🎯 Our Maven Courses
 
