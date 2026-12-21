@@ -98,6 +98,7 @@ Newest first:
 - [ICLR 2024 Paper Summaries](https://areganti.notion.site/06f0d4fe46a94d62bff2ae001cfec22c?v=d501ca62e4b745768385d698f173ae14)
 - [LLM Lingo](resources/llm_lingo): a 6-part glossary of common LLM terms.
 - [Monthly Best GenAI Papers](research_updates/): monthly paper lists, latest list June 2026 (see [Understand AI](journeys/understand.md#understand-301-the-frontier-feed)).
+- [CNAI.dev](https://cnai.dev/) ([GitHub mirror](https://github.com/chunniunaihaohe/awesome-china-ai-dev)): English-first developer reference tracking China-origin LLM API pricing on OpenRouter, an 8-family open-weight commercial license matrix (DeepSeek, Qwen, GLM, Kimi, MiniMax, Hunyuan, ByteDance Seed, Xiaomi MiMo), and 80 overseas-reachable AI tools.
 
 ---
 
