@@ -162,4 +162,6 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 
 **Getting Started with NotebookLM:**  
-- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys.
