@@ -162,4 +162,13 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 
 **Getting Started with NotebookLM:**  
-- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)
+---
+
+## LiteLLM
+
+**LiteLLM** is an open-source (MIT) AI Gateway with a Rust core and Python SDK that unifies 140+ LLM providers behind a single OpenAI-compatible API, with load balancing, fallbacks, virtual-key budgets, guardrails, and a built-in MCP Gateway.  
+[Explore LiteLLM Docs](https://docs.litellm.ai/?utm_source=awesome-list&utm_medium=curated-list&utm_campaign=bucket4-awesome-lists)
+
+**Getting Started with LiteLLM:**  
+- [Visit LiteLLM on GitHub](https://github.com/BerriAI/litellm)
