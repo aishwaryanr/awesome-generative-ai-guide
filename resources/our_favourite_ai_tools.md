@@ -163,3 +163,13 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 **Getting Started with NotebookLM:**  
 - [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+
+## DSH Explore
+
+[DSH Explore](https://dshapp.ai/) is a collection of interactive AI projects and a plugin for DeepSeek Harness. Try an example in the browser before describing a change to a coding assistant.
+
+**Getting Started with DSH Explore:**
+- Turn the pieces in [Shadow Sculptures](https://dshapp.ai/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22) by tingfeng347. What tells you the pieces are almost aligned?
+- In [Between the Shelves](https://dshapp.ai/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584) by Cristian Correa, move sideways and compare the motion of nearby and distant shelves.
+- Combine the two ideas in a small prototype. Ask a model to split a letter across two shelves that move at different speeds. Check that releasing an arrow key leaves both halves in place.
+- Optional: [install the plugin](https://dshapp.ai/plugin) to search in chat and try examples in the sidebar. On supported projects, Remix drafts an editable prompt with the creator’s name and source link.
