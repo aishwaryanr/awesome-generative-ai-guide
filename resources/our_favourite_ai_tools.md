@@ -162,4 +162,11 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 
 **Getting Started with NotebookLM:**  
-- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
+- [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)
+
+---
+
+## MakeAIVideo
+
+**MakeAIVideo** is a browser-based AI video generation platform that turns text scripts, prompts, and images into ready-to-publish short-form and marketing videos without complex timeline editing.  
+[Visit MakeAIVideo](https://makeaivideo.ai)
