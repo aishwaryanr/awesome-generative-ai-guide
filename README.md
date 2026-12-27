@@ -64,6 +64,7 @@ For courses and learning resources by topic, see the **[Courses and Learning Res
 Discover our favorite AI tools spanning every layer of AI application development. See [Our Favourite AI Tools](resources/our_favourite_ai_tools.md).
 
 ---
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## :computer: Interview Prep
 
