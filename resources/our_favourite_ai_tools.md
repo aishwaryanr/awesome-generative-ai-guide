@@ -164,7 +164,6 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 **Getting Started with NotebookLM:**  
 - [Get started with NotebookLM and NotebookLM Plus](https://support.google.com/notebooklm/answer/15724458?hl=en)  
 
-
 ## CutHop
 
 **CutHop** is a browser-based AI music video workspace: beat detection with a BPM and beat map, storyboard-to-video planning, and Spotify Canvas export. Analysis runs client-side, so a track can be turned into a shot list without installing anything.
