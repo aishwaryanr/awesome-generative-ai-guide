@@ -166,5 +166,14 @@ One of its latest features, Audio Overview, transforms text-based sources into e
 
 ## CutHop
 
-**CutHop** is a browser-based AI music video workspace: beat detection with a BPM and beat map, storyboard-to-video planning, and Spotify Canvas export. Analysis runs client-side, so a track can be turned into a shot list without installing anything.
+**CutHop** is a browser-based AI music video workspace: drop in a track and it detects the BPM, builds a beat map, and turns that beat map into an editable storyboard you can render into video or export as a looping Spotify Canvas.
 [Visit CutHop](https://cuthop.com/)
+
+Because the analysis runs client-side there is nothing to install, and beat detection needs no account: audition a song, get its tempo and downbeats, and lay out a shot list that follows the music instead of guessing at cut points. That makes it useful for producers and short-form creators who want a music-driven edit rather than another text-to-video prompt.
+
+CutHop also covers the steps around the edit itself — storyboard-to-video planning for hooks and lyric videos, and Canvas export sized for Spotify's looping player — so one beat map can feed both a full video and a social snippet.
+
+**Getting Started with CutHop:**  
+- [CutHop Beat Detector](https://cuthop.com/beat-detector) — free, no sign-in  
+- [AI Storyboard to Video](https://cuthop.com/ai-storyboard-to-video)  
+- [Spotify Canvas Maker](https://cuthop.com/spotify-canvas-maker)
