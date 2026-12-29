@@ -137,6 +137,13 @@ Additionally, Vercel v0 offers detailed analytics and logs that enable developer
 - [Vercel v0 Documentation](https://v0.dev/docs)  
 - [Youtube: Build anything with v0 (3D games, interactive apps)](https://www.youtube.com/watch?v=zA-eCGFBXjM)
 
+## Alook
+
+**Alook** is an open-source (Apache-2.0) team and community chat workspace where humans and local AI coding agents (Claude Code, OpenAI Codex, OpenCode, Cursor CLI) collaborate in shared channels with zero per-seat fees.
+[Explore Alook](https://alook.ai/)
+
+Rather than moving your codebase to a cloud sandbox, Alook connects coding agents running locally on your own machine so your repositories, git credentials, and existing subscriptions stay local while teammates collaborate and steer runs from desktop or mobile.
+
 ## Replit Agents
 
 **Replit Agents** are AI-powered assistants integrated into the Replit online coding environment, designed to streamline the entire development lifecycle. These agents assist developers by automating routine coding tasks, suggesting improvements, and even debugging code in real time—all directly within the IDE.  
