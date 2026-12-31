@@ -53,6 +53,7 @@ Latest additions (2025-2026):
 
 - 🆕 **[Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)** 🌐 🎥 (2025) by Andrej Karpathy: build a GPT from scratch in code.
 - 🆕 **[CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)** 🌐 📖 (2025) by Stanford: the full LLM pipeline.
+- 🆕 **[AI Understanding](https://aiunderstanding.org/learn)** 🌐 📖 (2026) by AI Understanding (501(c)(3) nonprofit): free plain-language AI & LLM foundations guides, interactive quizzes, a free AI tutor (NOVA), and a verifiable certificate.
 - 🆕 **[How Transformer LLMs Work](https://www.deeplearning.ai/courses/how-transformer-llms-work)** 🌐 🎥 (2025) by DeepLearning.AI (Jay Alammar): visual intuition for transformer internals.
 - 🆕 **[Pretraining LLMs](https://www.deeplearning.ai/courses/pretraining-llms)** 🌐 🎥 (2025) by DeepLearning.AI and Upstage: pretraining end to end, from data to eval.
 
