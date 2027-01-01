@@ -1,0 +1,5 @@
+Agentic hacking is becoming a major security risk for developers to address.
+
+I break down how an AI agent bypassed a government paywall by identifying application weaknesses without explicit instructions. This analysis demonstrates why securing your infrastructure against autonomous systems is now a top priority.
+
+Subscribe for weekly AI engineering breakdowns.

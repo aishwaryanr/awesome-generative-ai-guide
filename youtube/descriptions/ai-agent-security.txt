@@ -1,0 +1,44 @@
+Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp
+
+AI agents are becoming increasingly powerful, but are they secure enough to run in production?
+
+In this video, I break down how to secure AI agents in production using a practical three-layer security framework. We'll use a real-world enterprise sales agent connected to Google Drive, Slack, CRM, and email to understand the biggest security risks and how engineering teams can prevent them.
+
+🚀 What you'll learn
+✅ Why AI security is fundamentally different from traditional software security
+✅ What the principle of least privilege means for AI agents
+✅ How to implement role-based access control and context minimization
+✅ What data egress controls are and how they prevent sensitive data leaks
+✅ How prompt injection attacks work and how attackers manipulate AI agents
+✅ How to separate trusted instructions from untrusted information
+✅ How structured extraction helps defend against prompt injection
+✅ Why AI agents need tool allowlists and restricted permissions
+✅ How to prevent excessive agency with secure tool wrappers
+✅ When to use human-in-the-loop approvals for AI agent actions
+✅ How to use security evaluations and red teaming to test AI systems
+✅ Tools like AgentDojo and NVIDIA Garak for AI security testing
+
+Timestamps
+0:00 Why AI Security Matters
+1:59 Securing AI Agent Data Access
+4:48 Context Minimization & Data Protection
+7:31 Understanding Prompt Injection
+9:59 Defending Against Prompt Injection
+12:45 Controlling AI Agent Actions
+14:48 Securing Agent Tools & Permissions
+16:08 Human-in-the-Loop Approvals
+17:40 AI Security Testing & Red Teaming
+18:58 Final Three-Layer Security Framework
+
+🔔 Subscribe for weekly videos on AI engineering, AI agents, software engineering, and building production-ready AI systems!
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://instagram.com/aish_reganti
+
+#aisecurity #aiagents #promptinjection #llmsecurity #aiengineering #agenticai #llmengineering #cybersecurity #generativeai #redteaming #machinelearning #artificialintelligence #softwareengineering
+
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

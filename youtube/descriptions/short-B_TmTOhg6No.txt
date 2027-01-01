@@ -1,0 +1,7 @@
+AI writing often sounds repetitive because models rely on human feedback loops that prioritize predictable, safe outputs. Learn why relying on automated edits can weaken your prose.
+
+This video explains how current training methods and reward models shape the way AI models generate text. We explore the limitations of these systems when used for essay editing and why they often demolish original voice, leading to generic results. This breakdown is for writers and students who want to understand the mechanics behind the bland, repetitive patterns common in machine-generated content.
+
+By understanding these reinforcement learning constraints, you can better identify when to keep your own writing style intact instead of deferring to AI suggestions. We look at how the bare minimum approach in model training creates a ceiling for creative quality. Use this analysis to improve your editing process and maintain control over your own work as you integrate AI writing tools into your workflow.
+
+Subscribe for weekly videos on AI engineering, LLM optimization, and building production-ready AI systems!

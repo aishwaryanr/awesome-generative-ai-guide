@@ -1,0 +1,44 @@
+Join our free AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+Everyone is learning AI agents, RAG, MCP, and the latest AI tools. But most people are skipping the fundamentals that make everything else easier to understand.
+
+In this video, I'll take you through 70 years of Artificial Intelligence, starting from when the term AI was first coined in 1956 all the way to modern Agentic AI.
+
+We'll break down the five major eras of AI using simple explanations and real-world examples, so you can understand how AI actually works and build a strong foundation before jumping into advanced AI systems.
+
+🚀 What you'll learn
+✅ The history and evolution of Artificial Intelligence over the last 70 years
+✅ Rule-Based Systems: How early AI systems worked using predefined rules
+✅ Machine Learning: How machines learn patterns from data instead of following written rules
+✅ Training vs Inference: Understanding how AI models learn and make predictions
+✅ Features, Weights, and Parameters: The fundamental building blocks of machine learning
+✅ Traditional ML Algorithms: Linear Regression, Logistic Regression, and Decision Trees
+✅ Neural Networks and Deep Learning: How artificial neurons work and learn from data
+✅ Different Neural Network Architectures: CNNs, RNNs, Fully Connected Networks, and Transformers
+✅ Generative AI: How LLMs and multimodal models generate new content
+✅ Prompts vs Context: Understanding what goes into an AI model
+✅ Agentic AI: How AI agents use tools, memory, and instructions to complete tasks
+✅ Model + Harness: Understanding the software layer behind modern AI agents
+✅ How AI evolved from performing individual tasks to automating complete workflows
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven Course: https://maven.com/aishwarya-kiriti/genai-system-design
+
+Timestamps
+0:00 70 Years of AI
+2:11 Real-World Example
+3:34 Rule-Based AI
+5:51 Machine Learning Explained
+14:36 Neural Networks & Deep Learning
+20:07 Generative AI Explained
+23:00 Agentic AI Explained
+26:47 The Evolution
+
+🔔 Subscribe for more videos on AI engineering, AI system design, AI agents, generative AI, software engineering, and building production-ready AI applications!
+
+#aifundamentals #artificialintelligence #machinelearning #deeplearning #generativeai #aiagents #agenticai #llm #aisystemdesign #neuralnetworks #aiengineering #transformers #techcareers

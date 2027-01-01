@@ -1,0 +1,51 @@
+Join our free AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+More than a billion people use ChatGPT, but very few understand how Large Language Models (LLMs) actually work.
+
+Everyone is using AI tools, reasoning models, and AI agents. But to build real-world AI applications, you first need to understand what's happening inside these models.
+
+In this video, I'll break down how Large Language Models work, from tokenization and transformers to attention mechanisms, model training, and reasoning models.
+
+🚀 What you'll learn
+✅ How Large Language Models (LLMs) actually work under the hood
+✅ Tokenization and Embeddings: How text gets converted into numbers that models can understand
+✅ Recurrent Neural Networks (RNNs): How earlier language models processed information
+✅ Transformers Explained: How the architecture changed the way AI models process language
+✅ Attention Mechanism: How LLMs identify and focus on important information
+✅ Transformer Architecture: Understanding the building blocks behind modern LLMs
+✅ Next-Token Prediction: How LLMs generate answers one token at a time
+✅ Temperature: How randomness and creativity affect model outputs
+✅ LLM Training: Understanding the three major phases of model training
+✅ Pre-training: How models learn language from massive amounts of data
+✅ Supervised Fine-Tuning (SFT): How models learn to follow instructions and answer questions
+✅ RLHF: How human feedback shapes model responses
+✅ Reasoning Models: How models break complex problems into smaller steps
+✅ Knowledge Cutoff: Why LLMs don't automatically know about recent events
+✅ Context Windows: What goes into an LLM's context and why it has limits
+✅ Input vs Output Tokens: Understanding token usage, computation, and API pricing
+✅ Open vs Closed Models: Understanding closed-source, open-weight, and fully open models
+✅ Model vs Application: Why ChatGPT is more than just an LLM
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven Course: https://maven.com/aishwarya-kiriti/genai-system-design
+
+Timestamps
+0:00 Intro
+0:56 How LLMs Process Information
+4:22 From RNNs to Transformers
+6:22 Attention & Transformer Architecture
+10:32 How LLMs Generate Answers
+12:38 How LLMs Are Trained
+17:32 Reasoning Models Explained
+20:24 Context Windows & Knowledge Cutoff
+24:16 Token Costs & Model Types
+27:09 ChatGPT
+
+🔔 Subscribe for more videos on AI engineering, AI system design, Large Language Models, generative AI, AI agents, and building production-ready AI applications!
+
+#aifundamentals #llm #largelanguagemodels #artificialintelligence #transformers #machinelearning #generativeai #aisystemdesign #reasoningmodels #aiengineering #chatgpt #deeplearning #aiagents

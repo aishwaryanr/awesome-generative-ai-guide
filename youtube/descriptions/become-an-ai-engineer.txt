@@ -1,0 +1,51 @@
+Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp
+
+Kiriti has spent over a decade building AI systems, worked on Google's massive ads infrastructure, was a founding engineer at an AI startup acquired by NVIDIA, and most recently was part of OpenAI's Codex team.
+
+In this conversation with Kiriti, we break down how to become an AI engineer in 2027, whether you really need a master's degree or PhD, which skills matter most, how to build projects that stand out, and how AI engineering interviews are changing at companies like OpenAI.
+
+Maven course mentioned in the video: https://maven.com/aishwarya-kiriti/genai-system-design
+
+
+💡 Kiriti shares:
+✅ Why 95% of AI engineering roles focus on the application layer rather than training foundational models
+✅ Whether you need a master's degree or PhD to become an AI engineer
+✅ The different career paths within AI engineering
+✅ Why building 10 basic AI projects won't help you stand out
+✅ How to build projects that demonstrate real technical depth and problem-solving skills
+✅ How to write a strong AI engineering resume using the XYZ framework
+✅ Whether AI certifications are still worth pursuing
+✅ How to get practical AI engineering experience as a fresher
+✅ Whether LeetCode is dead and how much coding interview preparation you actually need
+✅ Why system design is becoming more important, even for early-career engineering roles
+✅ How OpenAI's engineering interview process is changing
+✅ What makes candidates stand out during technical interviews
+✅ Why storytelling and explaining your projects clearly matter
+✅ Why you should be able to teach your interviewer something new
+✅ How the best engineers at OpenAI identify inefficiencies and remove friction
+✅ Why becoming an agent-native engineer is increasingly important
+
+📌 Chapters
+0:00 Intro
+1:37 Kiriti's Engineering Journey
+4:35 Do You Need a Master's or PhD?
+5:45 The Different Types of AI Engineering Roles
+7:39 Why Most AI Projects Don't Stand Out
+9:25 How to Write a Strong AI Engineer Resume
+12:49 The AI Engineer Roadmap for Beginners
+17:18 Are AI Certifications Worth It?
+19:07 How to Gain Experience as a Fresher
+20:17 Is LeetCode Dead?
+23:33 OpenAI's Interview Process
+25:14 The Rise of Take-Home Assignments
+27:28 What Makes Candidates Stand Out?
+32:06 What Makes OpenAI Engineers Different?
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://instagram.com/aish_reganti
+
+#ai #aiengineer #aiengineering #openai #codex #techcareers #aijobs #softwareengineering #machinelearning #learnai #aitrends #coding #programming #techjobs #engineeringjobs #codinginterview #systemdesign #leetcode #techcareer #careeradvice #aiagents #llm #generativeai #buildinpublic #developer #softwareengineer #techindustry #aiprogramming #futureofwork #engineeringcareer

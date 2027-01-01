@@ -1,0 +1,7 @@
+AI subscriptions are likely to become much more expensive. We examine why current pricing models may soon fail to cover actual usage costs.
+
+Anthropic's recent IPO filing provides a glimpse into the economics of large-scale model deployment. While users currently pay a flat fee, many agents run for hours at a time, consuming compute resources that far exceed the price of a standard monthly plan. We analyze the gap between current subscription revenue and the true cost per token to determine if your future bills will align with your actual usage patterns.
+
+This breakdown is for engineers and power users who want to understand the sustainability of AI business models. By looking at current usage data, we can forecast how companies will likely adjust their billing structures as the underlying infrastructure costs evolve. Understanding these shifts is essential for planning your software architecture and budget as your reliance on automated systems grows.
+
+Subscribe for weekly videos on tech, AI, software engineering, and career advice!

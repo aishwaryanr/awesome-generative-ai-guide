@@ -1,0 +1,7 @@
+Learn the technical difference between skills and sub-agents to improve your AI engineering architecture. Master how to structure your agents for better task execution.
+
+This breakdown covers the distinction between skills and sub-agents, a common interview question for AI developers. We define these concepts across three levels, moving from basic definitions to advanced implementation strategies. You will see how main agents and sub-agents interact during complex workflows, such as code review or bug investigation, and learn which tool type is more effective for specific engineering tasks.
+
+By understanding these architectural patterns, you can better decide when to deploy a simple skill versus a more autonomous sub-agent within your systems. This analysis provides a clear framework for building production-ready AI systems that handle multi-step processes more efficiently.
+
+Subscribe for weekly videos on AI engineering, LLM optimization, and building production-ready AI systems!

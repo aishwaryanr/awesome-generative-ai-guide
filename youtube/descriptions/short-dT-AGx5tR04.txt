@@ -1,0 +1,9 @@
+Do expert personas improve AI answers? Wharton researchers tested prompts like “You are a world-class expert” on six AI models using hard questions in physics, chemistry, engineering and law. Expert personas didn’t reliably improve accuracy, and on one benchmark, nine comparisons came out significantly worse.
+
+Low-knowledge personas like “toddler” lowered accuracy in four of six models. Given an unrelated expert role, Gemini 2.5 Flash declined to answer about 10 times out of 25, saying it lacked the expertise.
+
+Personas still help with tone and perspective. For accurate answers, spend your prompt on context, examples and clear instructions.
+
+Source: Wharton Generative AI Labs, “Playing Pretend: Expert Personas Don’t Improve Factual Accuracy”
+
+#PromptEngineering #ChatGPT #AIPrompts #AITips #LLM

@@ -1,0 +1,7 @@
+Learn how interviewers catch fake AI resumes by testing your technical depth on multi-agent systems and prompt caching.
+
+Many candidates claim to build complex AI agents to reduce metrics by 200%, but they often crumble when asked about the engineering reality. This video shows you why hiring managers are moving past surface-level project descriptions to verify if you actually understand prompt caching efficiency and guardrail maintenance.
+
+We break down why technical judgment matters more than the buzzwords on your CV. If you cannot explain the architecture behind your AI engineering projects, you will likely fail the technical interview. Learn how to speak to the specific implementation details that separate legitimate engineers from those who simply copy-paste code.
+
+Subscribe for weekly career strategy breakdowns, and comment on the most difficult technical question you have faced in an AI interview.

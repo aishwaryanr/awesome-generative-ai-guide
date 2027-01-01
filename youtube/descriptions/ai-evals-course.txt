@@ -1,0 +1,56 @@
+Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+Take the Certification Quiz: forms.gle/cY6xPKCn77hBT3rP9
+
+Tag us!
+Kiriti's LinkedIn: https://www.linkedin.com/in/sai-kiriti-badam/
+Aishwarya's LinkedIn: https://www.linkedin.com/in/areganti/
+
+AI Evals are quickly becoming one of the most important skills for AI engineers. Leaders at companies like OpenAI and Anthropic have highlighted their importance, and they're increasingly becoming a key topic in AI engineering interviews.
+
+But understanding AI Evals, knowing what to measure, and actually building reliable evaluation systems are three very different things.
+
+In this video, I break down everything you need to know about AI Evals, from the fundamentals of model and product evaluations to building evaluation frameworks, implementing metrics, and monitoring AI systems in production.
+
+Taught by engineers with over a decade of experience building AI systems at OpenAI, Google, AWS, and Microsoft, this free course will take you from the basics to practical implementation using Arize Phoenix.
+
+🚀 What you'll learn
+✅ Understand what AI Evals are and why they're essential for building reliable AI products
+✅ Learn the difference between model evaluations and product evaluations
+✅ Understand why high benchmark scores don't guarantee that your AI product will work
+✅ Build an evaluation framework using inputs, expected behavior, and actual outputs
+✅ Create reference datasets and identify the right evaluation metrics and rubrics
+✅ Implement evaluations using human feedback, code-based metrics, and LLM judges
+✅ Understand how to calibrate LLM judges against human evaluations
+✅ Learn how to deploy AI systems and monitor their performance in production
+✅ Build production monitoring strategies using log filtering, guardrails, and continuous feedback
+✅ Create a continuous improvement flywheel to make your AI products better over time
+✅ Understand common misconceptions about AI evaluations
+✅ Get hands-on experience with Arize Phoenix, tracing, LLM evaluations, and experiments
+✅ Learn how to identify failures, evaluate AI agent performance, and improve your systems
+
+Timestamps
+0:00 Why AI Evals Matter
+2:31 What Are AI Evals?
+15:14 Model vs. Product Evals
+26:45 Building an Evaluation Framework
+37:48 Creating Reference Datasets
+48:56 Human Evals, Code Metrics & LLM Judges
+57:34 Taking AI Systems to Production
+1:08:43 Production Monitoring Strategies
+1:24:45 The Continuous Improvement Flywheel
+1:34:38 Common AI Evals Misconceptions
+1:48:14 Hands-On AI Evals With Arize Phoenix
+1:54:16 Running Evaluations on AI Traces
+1:59:51 Experiments & Improving AI Performance
+
+🔔 Subscribe for more videos on AI engineering, AI agents, LLMs, AI system design, RAG, machine learning, and building production-ready AI applications!
+
+#aievals #aievaluation #aiengineering #aiagents #llm #llmevaluation #arizephoenix #generativeai #machinelearning #llmops #aisystemdesign #artificialintelligence
+
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

@@ -1,0 +1,43 @@
+Join our free 4-week bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+I've interviewed hundreds of AI engineers, first at AWS and now at my own company. And I've noticed that most candidates know the textbook answers but struggle with real-world engineering decisions.
+
+In this video, I break down **9 common AI engineering interview questions**, with three levels of answers: basic knowledge, practical engineering trade-offs, and the deeper insights that impress hiring managers.
+
+🚀 What you'll learn
+✅ How to choose the right AI model based on performance, cost, latency, and product evaluations
+✅ RAG vs Fine-Tuning: When to use each approach and how to make the right trade-offs
+✅ How to handle large context windows and when you actually need RAG
+✅ How to evaluate AI applications when there's no single correct answer
+✅ How to debug RAG systems using context precision and context recall
+✅ Skills vs Subagents: Understanding context isolation and progressive disclosure
+✅ How to reduce AI application latency and optimize model performance
+✅ Single-Agent vs Multi-Agent Systems: When to use each architecture
+✅ How to secure AI agents against prompt injection and unauthorized tool access
+✅ What separates basic AI knowledge from real-world engineering judgment
+
+Timestamps
+0:00 9 AI Engineering Interview Questions
+1:27 Choosing the Right AI Model
+4:51 Free AI System Design Bootcamp
+5:27 RAG vs Fine-Tuning
+8:37 Do You Still Need RAG with a Million-Token Context Window?
+11:14 How to Evaluate AI Applications
+14:32 Debugging RAG Systems
+17:43 Skills vs Subagents in AI Agents
+20:47 How to Reduce AI Application Latency
+23:21 Single-Agent vs Multi-Agent Systems
+27:05 How to Secure AI Agents Against Prompt Injection
+29:39 How Many Questions Did You Get Right?
+
+🔔 Subscribe for more videos on AI engineering, AI system design, AI agents, software engineering, and building production-ready AI applications!
+
+#aiengineering #aiinterview #aiengineer #aisystemdesign #rag #finetuning #aiagents #llmengineering #machinelearning #systemdesign #forwarddeployedengineer #mcp #agenticai #softwareengineering #techcareers
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

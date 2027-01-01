@@ -1,0 +1,4 @@
+Google researchers froze a Gemini model and let another AI rewrite the code around it.
+The coding agent went from solving 5% of held-out tasks to 40%.
+
+#AIAgents #Gemini #ClaudeCode

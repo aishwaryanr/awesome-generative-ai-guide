@@ -1,0 +1,37 @@
+Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+With over a decade of experience building AI systems at AWS, OpenAI, and Google, we've put together a beginner-friendly bootcamp to help you understand how to design and build real-world AI applications.
+
+The bootcamp starts on December 28, with new lectures every Monday and Wednesday through January 20. You'll also get hands-on assignments, assessment quizzes, and a certificate of completion after completing all eight quizzes.
+
+🚀 What you'll learn
+✅ Understand how LLMs and AI models work, how they're trained, and their core foundations
+✅ Learn prompt engineering and context engineering to give AI models the right instructions and information
+✅ Understand AI agents, agentic tool calling, and how agents interact with external systems
+✅ Learn MCP and modern AI agent design patterns
+✅ Work with vector databases, embeddings, and Retrieval-Augmented Generation (RAG)
+✅ Understand how to build AI applications that retrieve and use your own data
+✅ Learn AI evaluation (Evals), security, and fine-tuning
+✅ Understand how to design reliable, production-ready AI applications
+✅ Learn how to approach and crack AI system design interviews
+✅ Build practical skills through hands-on assignments, quizzes, and real-world applications
+
+🎓 What's included
+✅ 8 structured lectures released on YouTube
+✅ Weekly hands-on assignments and labs
+✅ Assessment quizzes for every lecture
+✅ Learning resources on the Level Up Labs education portal
+✅ Certificate of completion after passing all 8 quizzes
+✅ Direct access to instructors through YouTube comments
+
+🔔 Subscribe for more videos on AI engineering, AI system design, AI agents, LLMs, RAG, software engineering, and building real-world AI applications!
+
+#aisystemdesign #aiengineering #ai2027 #aiengineer #aiagents #llm #rag #mcp #generativeai #machinelearning #softwareengineering #techcareers #aijobs
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

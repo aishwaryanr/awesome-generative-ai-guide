@@ -1,0 +1,7 @@
+Is Claude Opus nerfed? We analyze recent developer reports of degraded reasoning to determine if Anthropic actually changed the model.
+
+Recent community speculation suggests a potential decline in Claude reasoning capabilities before tool calls. We examine the evidence by comparing individual developer observations against broader dataset trends. This breakdown is for engineers who want to understand how to interpret model performance shifts and differentiate between genuine architectural changes and complex task completion variables.
+
+Data analysis indicates that the underlying model may remain stable despite perceived fluctuations in performance. By looking at these metrics, you can better assess when a reported LLM nerf is a statistical reality or an artifact of specific prompt engineering. Understanding these model evaluation methods is essential for maintaining consistent results in your AI engineering workflows.
+
+Subscribe for weekly videos on AI engineering, LLM optimization, and building production-ready AI systems!

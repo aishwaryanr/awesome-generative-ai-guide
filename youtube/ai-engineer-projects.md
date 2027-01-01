@@ -1,8 +1,10 @@
 # AI Engineer Projects That Get You Hired
 
-**Published YouTube description:** [Read the full description](descriptions/ai-engineer-projects.txt)
+**[Watch the December 2026 edition and read its transcript](ai-engineer-projects-2027.md)** · [Jump to the 6 projects](#the-6-projects) · [Copy the prompt](#the-prompt-from-the-video)
 
-[Watch on YouTube](https://www.youtube.com/watch?v=jOF-AhGIP4Q) · 2026-10-08
+**October 2026 YouTube description:** [Read the full description](descriptions/ai-engineer-projects.txt)
+
+[Watch the October 2026 edition on YouTube](https://www.youtube.com/watch?v=jOF-AhGIP4Q) · 2026-10-08
 
 ## In this video
 

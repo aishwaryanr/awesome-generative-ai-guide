@@ -1,0 +1,9 @@
+Join our FREE 4-week AI System Design Bootcamp, taught by ex-OpenAI and AWS engineers. We start December 28.
+
+Sign up free 👉 https://education.levelup-labs.ai/bootcamp
+
+For a clickable link, tap the related video below my name and open its description.
+
+We’ll cover LLMs, AI agents, prompt and context engineering, MCP, RAG, evals, security, fine-tuning and AI system design interviews.
+
+From December 28 to January 20, we’ll release 2 free lectures a week on YouTube, every Monday and Wednesday. You’ll also get weekly hands-on projects. Complete all the quizzes to earn your certificate.

@@ -6,6 +6,17 @@ Video guides, transcripts, descriptions, code, and resources from my channel.
 
 | Video | What it covers | Published |
 |---|---|---|
+| [OpenAI Engineer Explains How LLMs Are Built and Trained](how-llms-work.md) | How a transformer answers a question, how training shapes the reply, and what the application adds | 2026-12-30 |
+| [AI was HARD Until I Learned these Fundamentals \| AI System Design Course #1](ai-fundamentals.md) | How an airline can route a support ticket, draft a reply, and act on a cancellation using 5 generations of AI | 2026-12-28 |
+| [AI Agents: The Most Valuable Skill You Can Learn in 2027](ai-agent-design-patterns.md) | 4 workflows, 2 autonomous agent patterns, and 2 ways for agents to coordinate | 2026-12-24 |
+| [AI Evals: The Most Valuable Skill You Can Learn in 2027](ai-evals-course.md) | The full course, from a first reference dataset to monitoring production traffic and running experiments in Arize Phoenix | 2026-12-20 |
+| [4-Week FREE AI System Design Bootcamp \| Ex-OpenAI, Amazon](ai-system-design-bootcamp.md) | The 8-lecture schedule, weekly assignments, assessment quizzes, and certificate requirements | 2026-12-17 |
+| [The Old Way of Building AI Projects Won't Get You Hired in 2027](ai-engineer-projects-2027.md) | 6 project walkthroughs, what to measure, and a prompt for finding a problem your target employer works on | 2026-12-10 |
+| [Give Me 30 Minutes, I'll Give You 10+ Years of AI Engineering Knowledge](ai-engineering-interview-questions.md) | 3 levels of answers for each question, from model selection and RAG debugging to agent security | 2026-12-03 |
+| [OpenAI Engineer: Fastest way to become an AI Engineer in 2027](become-an-ai-engineer.md) | Kiriti Badam on choosing a role, writing a one-page resume, and preparing for coding and system design interviews | 2026-11-27 |
+| [How to Build a Personal AI Agent That Works 24/7](personal-ai-agent.md) | How Fuse remembers preferences, works across apps, resumes background jobs, and knows when to interrupt you | 2026-11-19 |
+| [The AI Security Framework Every Engineer Needs to Know](ai-agent-security.md) | How to limit what a sales agent can read, which instructions it follows, and what it can do | 2026-11-12 |
+| [How RAG, Fine-Tuning, LoRA & RL Fit Together in One AI System](rag-and-fine-tuning.md) | When to retrieve better context or train a model, with case studies from Bridgewater and XY.AI | 2026-11-05 |
 | [2,000+ Hours of Learning Harness Engineering in 18 Minutes](build-your-own-harness.md) | NS Work notebook, local application, and the 4 responsibilities of a company harness | 2026-10-29 |
 | [2,000+ Hours of Learning Agentic AI System Design in 20 Minutes](ai-system-design.md) | A 5-layer design framework, KARC, and 10 worked cases with code | 2026-10-22 |
 | [How MCP Works in 2026 Explained For Beginners](mcp-in-2026.md) | MCP foundations, hosts/clients/servers, APIs vs. skills vs. plugins, and the four changes in 2026 | 2026-10-15 |
@@ -27,6 +38,8 @@ Video guides, transcripts, descriptions, code, and resources from my channel.
 
 Published long-form guides include their video link, transcript, companion resources, and full YouTube description. For runnable code, start with [NS Work](code/ns-work-harness/README.md) or the [system-design cases](../interview_prep/system-design/README.md). Some videos also have a companion file you can hand to your agent, like the [16 Claude Code tips](claude-code-16-tips.md).
 
-For the October short-form videos, see the [Shorts resource index](shorts-october-2026.md).
+## Shorts
+
+[December 2026](shorts-december-2026.md) · [November 2026](shorts-november-2026.md) · [October 2026](shorts-october-2026.md)
 
 Spotted a mistake? [Open an issue](https://github.com/aishwaryanr/awesome-generative-ai-guide/issues) and I will correct it here.

@@ -1,0 +1,43 @@
+Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp
+
+What does it actually take to build a personal AI agent like ChatGPT Dots, Meta Muse, or Grokbot from scratch?
+
+In this video, I break down the system design behind personal AI agents using a practical example called Fuse.
+
+We'll explore the architecture, key components, and engineering decisions needed to build an agent that remembers your preferences, works across applications, runs in the background, and proactively reaches out when something needs your attention.
+
+🚀 What you'll learn
+✅ The five core capabilities of a personal AI agent
+✅ How to implement user identity and long-term memory
+✅ How memory files, embeddings, and memory retrieval work
+✅ How connectors, tools, skills, and MCP work together
+✅ How to build long-running agents with background workers and checkpointing
+✅ How scheduled tasks, heartbeats, and event triggers make agents proactive
+✅ How decision engines determine when an agent should take action
+✅ How to build a communication gateway for Slack, WhatsApp, and other channels
+✅ How to make personal AI agents reliable, secure, and production-ready
+
+Timestamps
+0:00 Designing a Personal AI Agent
+1:15 Defining the Requirements
+2:52 Building Personalization & Memory
+6:27 Connecting Applications with Tools & MCP
+9:54 Building Long-Running Agents
+11:36 Checkpointing & Background Workers
+13:20 Making AI Agents Proactive
+16:42 Multi-Channel Communication
+18:59 Production Readiness: Security & Reliability
+20:28 Putting the Entire Architecture Together
+
+🔔 Subscribe for weekly videos on AI engineering, AI agents, software engineering, and building production-ready AI systems!
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://instagram.com/aish_reganti
+
+#aiagents #aisystemdesign #agenticai #aiengineering #llmengineering #mcp #personalaiassistant #chatgpt #openclaw #metamuse #langgraph #aiarchitecture #softwarearchitecture #systemdesigninterview #aiassistant #aiautomation
+
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

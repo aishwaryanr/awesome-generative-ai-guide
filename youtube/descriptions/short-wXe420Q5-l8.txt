@@ -1,0 +1,7 @@
+AI agents are generating code so fast that they have outgrown Git. Anthropic saw daily merges jump from 2,500 to 30,000.
+
+When code generation hits this scale, standard version control becomes a bottleneck. This video examines how Anthropic scaled their infrastructure to handle the immense volume of automated commits and the challenges of managing AI agents that operate at such a high velocity.
+
+By tracking the shift from human-led development to massive automation, we look at the systems required to keep software engineering stable. If you are interested in the future of automated coding or the backend complexity of scaling LLM engineering, this breakdown shows exactly how companies are adapting their workflows.
+
+Subscribe for weekly videos on tech, AI, software engineering, and career advice!

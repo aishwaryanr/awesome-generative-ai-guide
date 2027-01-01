@@ -1,0 +1,40 @@
+Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+Projects, datasets, tool stacks, and the prompt from the video: https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/youtube/ai-engineer-projects.md
+
+I've interviewed over 300 AI engineers during my time as a tech lead at AWS and while building my own startup. And one thing I've noticed is that simply adding keywords like RAG, AI agents, and MCP to your resume or building basic AI projects isn't enough to stand out anymore.
+
+In this video, I break down 6 industry-relevant AI engineering projects that will help you stand out in the 2027 job market.
+
+🚀 What you'll learn
+✅ Build a Document Intelligence Pipeline to extract structured data from unstructured documents
+✅ Build an Enterprise Search system using RAG, embeddings, vector databases, and hybrid search
+✅ Create a Conversation Intelligence system with speech-to-text, speaker diarization, and structured summaries
+✅ Build a Sovereign AI system using open-weight models, fine-tuning, quantization, and inference optimization
+✅ Develop Multi-Step Autonomous AI Agents with tool calling, observability, and human-in-the-loop safeguards
+✅ Build company-specific AI projects based on the engineering challenges of your dream companies
+✅ Use real-world public datasets like CUAD, Enterprise RAG Bench, AMI, BillSum, PubMedQA, and τ-bench
+✅ Evaluate AI systems using precision, recall, context precision, context recall, task success rate, and latency
+✅ Understand what to highlight on your resume and how to discuss your projects in AI engineering interviews
+✅ Learn why engineering judgment, architecture trade-offs, and evaluation matter more than simply generating code with AI
+
+Timestamps
+0:00 Intro
+0:52 Project 1
+4:53 Project 2
+8:41 Project 3
+12:10 Project 4
+15:49 Project 5
+18:48 Project 6
+21:37 Top 1% AI Projects
+
+🔔 Subscribe for more videos on AI engineering, AI system design, AI agents, RAG, LLMs, software engineering, and building production-ready AI applications!
+
+#aiengineering #aiengineer #ai2027 #aiprojects #aisystemdesign #aiagents #rag #llmengineering #machinelearning #generativeai #softwareengineering #techcareers #mcp #agenticai
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+Instagram: https://www.instagram.com/aish_reganti
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design

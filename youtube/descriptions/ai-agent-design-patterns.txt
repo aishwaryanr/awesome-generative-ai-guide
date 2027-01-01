@@ -1,0 +1,48 @@
+Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp
+
+I've spent over a decade building AI systems, including my time as a tech lead at AWS and now as the CEO of LevelUp Labs. Across 50+ production deployments, I've seen the same AI agent design patterns come up again and again.
+
+In this video, I break down 8 commonly used AI agent system design patterns that every AI engineer should understand when building production-ready applications.
+
+You'll learn how workflows, autonomous agents, and multi-agent systems work, what problems each architecture solves, and how to choose the right pattern based on your use case. We'll also explore the trade-offs between AI autonomy, human control, reliability, and system complexity.
+
+🚀 What you'll learn
+✅ Understand the agency-control trade-off when designing AI systems
+✅ Learn the difference between workflows, autonomous agents, and multi-agent systems
+✅ Understand Prompt Chaining and how to break complex tasks into sequential steps
+✅ Learn Routing and how AI systems handle different types of requests
+✅ Explore Parallelization to run independent AI tasks simultaneously
+✅ Understand the Evaluator-Optimizer Loop for improving AI-generated outputs
+✅ Learn how autonomous agents work through the Agent Loop
+✅ Understand the ReAct (Reason and Act) design pattern
+✅ Explore the Plan and Execute pattern for handling complex tasks
+✅ Understand the difference between multiple agents and multi-agent systems
+✅ Learn how Hierarchical Multi-Agent Systems use supervisors and sub-agents
+✅ Explore Peer-to-Peer Multi-Agent Systems and agent collaboration
+✅ Understand the trade-offs between autonomy, reliability, cost, and complexity
+✅ Learn when to use workflows, autonomous agents, or multi-agent architectures in production
+✅ Build a framework for choosing the right AI architecture for real-world applications
+
+Timestamps
+0:00 Intro & Agency-Control Trade-Off
+2:55 AI Workflow Patterns
+5:26 Prompt Chaining & Routing
+7:10 Parallelization & Evaluator-Optimizer
+10:30 Autonomous AI Agents
+13:03 ReAct & Plan-Execute
+15:02 Multi-Agent Systems
+16:52 Hierarchical & Peer-to-Peer Agents
+20:01 Choosing the Right AI Architecture
+21:39 Key Takeaways
+
+🔔 Subscribe for more videos on AI engineering, AI system design, AI agents, RAG, LLMs, machine learning, and building production-ready AI applications!
+
+#aiengineering #aiagents #aisystemdesign #agenticai #llm #llmengineering #multiagentsystems #aiarchitecture #generativeai #machinelearning #rag #artificialintelligence
+
+My LinkedIn: https://www.linkedin.com/in/areganti/
+Website: https://levelup-labs.ai/
+Free Newsletter: https://thenuancedperspective.substack.com/
+Free Courses: https://levelup-labs.ai/education
+My GitHub (AI resources): https://github.com/aishwaryanr/awesome-generative-ai-guide
+Instagram: https://www.instagram.com/aish_reganti
+Maven course: https://maven.com/aishwarya-kiriti/genai-system-design
