@@ -21,6 +21,7 @@ Learn how LLMs work well enough to build, the application stack, and your first 
 
 ### LevelUp Labs originals and guides
 
+- **[AI System Design Bootcamp](../free_courses/ai_system_design_bootcamp/README.md)** ⭐ 🎥 🛠️ (2026–2027) · Start with [LLM foundations](../topics/foundations.md) and build an airline support assistant in Week 1. The course continues through agents, RAG, evals and system design interviews.
 - **[Agentic AI Crash Course](../free_courses/agentic_ai_crash_course/README.md)** ⭐ 📖 (2025): 10 parts covering agents, tools, RAG, MCP, planning, memory, and multi-agent systems. Topic: [Agents](../topics/agents.md). Also relevant to [Understand 101](understand.md#understand-101-foundations-and-how-to-read-research).
 - **[GenAI Roadmap (5-day foundations)](../resources/genai_roadmap.md)** ⭐ 📖 (2024) 🟡 aging: a structured on-ramp to LLM foundations. Topic: [Foundations](../topics/foundations.md).
 - **[RAG Roadmap (3-day)](../resources/RAG_roadmap.md)** ⭐ 📖 (2024) 🟡 aging: a short path into retrieval-augmented generation. Topic: [RAG](../topics/rag.md).

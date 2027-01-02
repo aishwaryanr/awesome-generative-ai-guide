@@ -8,6 +8,8 @@
 
 Kiriti and I teach this free course over four weeks. The eight lectures run on Mondays and Wednesdays from December 28, 2026 through January 20, 2027. You can work through the recordings at your own pace.
 
+**[See the full bootcamp schedule, videos and lecture notes](../free_courses/ai_system_design_bootcamp/README.md)**
+
 **[Open the course portal for assignments, resources, and quizzes](https://education.levelup-labs.ai/bootcamp)**
 
 ## How the bootcamp works

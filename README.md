@@ -47,6 +47,7 @@ Or see the course and learning-resource catalog in one place: **[Courses and lea
 
 Free, created by [Aishwarya Naresh Reganti](https://www.linkedin.com/in/areganti/) and the [LevelUp Labs](https://levelup-labs.ai/) team, several with certification:
 
+- **[AI System Design Bootcamp](free_courses/ai_system_design_bootcamp/README.md)** (certified) · 8 free YouTube lectures and 4 optional projects, from LLM fundamentals to system design interviews.
 - **[AI Evals for Everyone](free_courses/ai_evals_for_everyone/README.md)** (certified): 10 chapters on evaluating LLM and agentic systems.
 - **[OpenClaw Mastery for Everyone](free_courses/openclaw_mastery_for_everyone/README.md)** (certified): a 10-day path to configure and run your own personal AI assistant.
 - **[Agentic AI Crash Course](free_courses/agentic_ai_crash_course/README.md)**: 10 parts on agents, tools, RAG, MCP, planning, memory, and multi-agent systems.
@@ -82,6 +83,7 @@ Everyone starts with the shared **[GenAI Interview Questions](interview_prep/60_
 
 Newest first:
 
+- **[AI System Design Bootcamp](free_courses/ai_system_design_bootcamp/README.md)** is live. Watch the lectures on YouTube and take the quizzes on the [free course portal](https://education.levelup-labs.ai/bootcamp).
 - **Build your own company harness:** the NS Work notebook and local application are available for the October 29, 2026 video. ([Guide and code](youtube/build-your-own-harness.md))
 - **AI system design:** the 5-layer video guide links to 10 worked cases with runnable code. ([Video guide](youtube/ai-system-design.md))
 

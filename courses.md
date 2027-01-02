@@ -148,6 +148,7 @@ and [topic pages](topics/).
 
 ## Building LLM Apps
 
+- **[AI System Design Bootcamp](free_courses/ai_system_design_bootcamp/README.md)** ⭐ 🎥 🛠️ (2026–2027) · 4 weeks on LLMs, context engineering, agents, RAG, evals and system design interviews. Complete 8 quizzes for a certificate.
 - **[Full Stack LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/)** 🌐 🎥 by FSDL
 - **[Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners/tree/main)** 🌐 📖 by Microsoft
 - **[Generative AI Foundations](https://www.youtube.com/watch?v=oYm66fHqHUM&list=PLhr1KZpdzukf-xb0lmiU3G89GJXaDbAIF)** 🌐 🎥 by AWS

@@ -16,6 +16,7 @@ How language models work: transformers, pretraining, the vocabulary, and the men
 
 ## 🏗️ Build 101
 
+- **[AI System Design Bootcamp](../free_courses/ai_system_design_bootcamp/README.md)** ⭐ 🎥 🛠️ (2026–2027) · Week 1 follows a passenger’s email through five eras of AI, then shows how a transformer generates a reply.
 - **[GenAI Roadmap (5-day foundations)](../resources/genai_roadmap.md)** ⭐ 📖 (2024) 🟡 aging: a structured on-ramp to the foundations you need to build.
 - **[Applied LLMs Mastery 2024, week 11: transformers and neural networks](../free_courses/Applied_LLMs_Mastery_2024/week11_foundations.md)** ⭐ 📖 (2024) 🔴 archived.
 - **[Applied LLMs Mastery 2024, week 1: practical introduction to LLMs](../free_courses/Applied_LLMs_Mastery_2024/week1_part1_foundations.md)** ⭐ 📖 (2024) 🔴 archived.
