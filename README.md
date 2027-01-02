@@ -100,6 +100,7 @@ Newest first:
 - [ICLR 2024 Paper Summaries](https://areganti.notion.site/06f0d4fe46a94d62bff2ae001cfec22c?v=d501ca62e4b745768385d698f173ae14)
 - [LLM Lingo](resources/llm_lingo): a 6-part glossary of common LLM terms.
 - [Monthly Best GenAI Papers](research_updates/): monthly paper lists, latest list June 2026 (see [Understand AI](journeys/understand.md#understand-301-the-frontier-feed)).
+- [Worked interview answers for GenAI and system design](https://github.com/clozo-ai/interview-prep-resources): step-by-step breakdowns for RAG, vector search, LLM agent orchestration and 200+ other backend and behavioural interview questions.
 
 ---
 
