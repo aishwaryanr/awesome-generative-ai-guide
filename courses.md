@@ -34,6 +34,8 @@ and [topic pages](topics/).
 - **[ChatGPT for Everyone](https://learnprompting.org/courses/chatgpt-for-everyone)** 🌐 📖 by Learn Prompting
 - **[Large Language Models (LLMs) (In English)](https://www.youtube.com/playlist?list=PLxlkzujLkmQ9vMaqfvqyfvZV_o8EqjAk7)** 🌐 🎥 by Kshitiz Verma (JK Lakshmipat University)
 - 🆕 **[Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)** 🌐 🎥 (2025) by Andrej Karpathy: build a GPT from scratch in code.
+- 🆕 **[Transformers from Scratch to Production](https://modelsofmind.com/teaching/transformers-from-scratch/)** 🌐 📖 (2026) by Eva Koroleva: build, train, evaluate and serve a translator in PyTorch.
+- 🆕 **[Transformer Architectures from BERT to Diffusion](https://modelsofmind.com/teaching/transformer-architectures/)** 🌐 📖 (2026) by Eva Koroleva: one model per lesson, written in PyTorch and checked against its official weights.
 - 🆕 **[CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)** 🌐 📖 (2025) by Stanford: the full LLM pipeline.
 - 🆕 **[How Transformer LLMs Work](https://www.deeplearning.ai/courses/how-transformer-llms-work)** 🌐 🎥 (2025) by DeepLearning.AI (Jay Alammar): visual intuition for transformer internals.
 - 🆕 **[Pretraining LLMs](https://www.deeplearning.ai/courses/pretraining-llms)** 🌐 🎥 (2025) by DeepLearning.AI and Upstage: pretraining end to end, from data to eval.
