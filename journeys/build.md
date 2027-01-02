@@ -85,6 +85,7 @@ Application building:
 - **[Training and Fine-Tuning LLMs for Production](https://learn.activeloop.ai/courses/llms)** 🌐 📖 by Activeloop
 - 🆕 **[Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api)** 🌐 📖 (2025) by Anthropic Academy: production API patterns and tool use.
 - 🆕 **[LLM Zoomcamp](https://datatalks.club/blog/llm-zoomcamp.html)** 🌐 🛠️ (2025) by DataTalks.Club: a free hands-on LLM engineering bootcamp.
+- 🆕 **[Gemini by Example](https://geminibyexample.com)** 🌐 🛠️ (2026) by Alex Strick van Linschoten: hands-on, annotated Python examples for the Google Gemini API (`google-genai` SDK) covering multimodal, tools, caching, and agents.
 
 Prompting (Topic: [Prompting](../topics/prompting.md)):
 
